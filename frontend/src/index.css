@@ -1,0 +1,173 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+:root {
+  --primary: #3b82f6;
+  --background: #e5e7eb;
+  --card-bg: #ffffff;
+  --text-main: #111827;
+  --text-muted: #6b7280;
+  --border-light: #e5e7eb;
+  --error: #e7195a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: var(--background);
+  color: var(--text-main);
+}
+
+header {
+  background: transparent;
+}
+
+header .container {
+  max-width: 420px;
+  margin: 20px auto 0;
+  padding: 0 16px;
+}
+
+header a {
+  text-decoration: none;
+  color: var(--text-main);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.pages {
+  max-width: 420px;
+  margin: 20px auto;
+  padding: 0 16px 40px;
+}
+
+.home {
+  display: block;
+  background: var(--card-bg);
+  border-radius: 24px;
+  padding: 20px 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.task-details {
+  background: var(--card-bg);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 14px;
+  border: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.task-details h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.task-details p,
+.task-details small {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.ghost-button,
+.delete-button,
+form button {
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.ghost-button {
+  padding: 10px 14px;
+  background: #eff6ff;
+  color: var(--primary);
+}
+
+.delete-button {
+  padding: 10px 14px;
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+form {
+  margin-top: 24px;
+}
+
+form h3 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  border: 1px solid var(--border-light);
+  font-size: 0.95rem;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: var(--primary);
+  color: white;
+  font-size: 0.95rem;
+}
+
+form button:hover {
+  background: #2563eb;
+}
+
+div.error {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  background: #fee2e2;
+  color: var(--error);
+  font-size: 0.85rem;
+}
+
+input.error {
+  border-color: var(--error);
+}
+
+.task-details.completed {
+  opacity: 0.65;
+}
+
+.task-details.completed h4 {
+  text-decoration: line-through;
+}
